@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/controllers/upload.controller.ts","./src/middleware/multer.middleware.ts","./src/routes/upload.route.ts","./src/utils/types.ts","./src/websockets/socket.ts"],"version":"5.8.3"}
