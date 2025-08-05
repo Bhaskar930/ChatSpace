@@ -1,4 +1,4 @@
-# 💬 Room Chat App — Instant Messaging Platform
+# 💬 Chat Space — Instant Messaging Platform
 
 A real-time, multi-room instant messaging platform built with the **MERN stack** and **Socket.IO** for WebSocket communication. Users can create or join chat rooms via unique room IDs and exchange messages in real time.
 
